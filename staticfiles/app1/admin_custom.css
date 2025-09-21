@@ -1,0 +1,29 @@
+/* Custom admin styles for red, pink, yellow theme */
+
+#header, #footer {
+    background-color: #ff4d6d !important; /* red-pink */
+}
+
+#sidebar {
+    background-color: #ffcc00 !important; /* yellow */
+}
+
+a, .module h2, .grp-module h2 {
+    color: #ff4d6d !important; /* red-pink */
+}
+
+th {
+    background-color: #ffcc00 !important; /* yellow */
+    color: #000 !important;
+}
+
+.button, input[type=submit] {
+    background-color: #ff4d6d !important;
+    border-color: #ff4d6d !important;
+    color: white !important;
+}
+
+.button:hover, input[type=submit]:hover {
+    background-color: #ff3366 !important;
+    border-color: #ff3366 !important;
+}
